@@ -1,5 +1,6 @@
 import { site, skills } from "@/data/site";
 import { Avatar } from "./Avatar";
+import { RevealOnScroll } from "./RevealOnScroll";
 
 function GitHubIcon() {
   return (
@@ -67,16 +68,18 @@ export function Hero() {
         </div>
       </div>
 
-      <div className="animate-fade-up-delay-3 mt-16 flex flex-wrap gap-2 border-t border-line pt-8">
-        {skills.map((skill) => (
-          <span
-            key={skill}
-            className="rounded-md bg-accent-light px-3 py-1 text-xs font-medium tracking-wide text-accent"
-          >
-            {skill}
-          </span>
-        ))}
-      </div>
+      <RevealOnScroll delay={400}>
+        <div className="mt-16 flex flex-wrap gap-2 border-t border-line pt-8">
+          {skills.map((skill) => (
+            <span
+              key={skill}
+              className="rounded-md bg-accent-light px-3 py-1 text-xs font-medium tracking-wide text-accent"
+            >
+              {skill}
+            </span>
+          ))}
+        </div>
+      </RevealOnScroll>
     </section>
   );
 }

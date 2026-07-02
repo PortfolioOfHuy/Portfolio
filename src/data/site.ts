@@ -42,6 +42,22 @@ export const featuredProjects: Project[] = [
     url: "https://kalma-homes.com/",
     year: "2026",
   },
+  {
+    title: "Xe máy Quốc Sự",
+    description:
+      "Showroom for motorcycle in Vietnam",
+    tags: ["Next.js", "Node.js", "PostgreSQL"],
+    url: "https://xemayquocsu.com/",
+    year: "2025",
+  },
+  {
+    title: "Tuệ An Bag",
+    description:
+      "Online store for bags in Vietnam",
+    tags: ["Next.js", "React", "TypeScript"],
+    url: "http://tueanbag.vn/",
+    year: "2025",
+  },
 ];
 
 export const skills = [
@@ -53,4 +69,9 @@ export const skills = [
   "MongoDB",
   "Docker",
   "AWS",
+  "Git",
+  "Python",
+  "C#",
+  "PHP",
+  "Java",
 ] as const;
